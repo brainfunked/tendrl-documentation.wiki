@@ -1,0 +1,10 @@
+Welcome to the tendrl project documentation wiki!
+
+= About Tendrl
+
+Tendrl project is a compilation of components that together make a modular, pluggable storage management stack. Tendrl Core is a stack that exposes the core management functionality over an API for other systems to leverage. Core is intended to be as lean as possible, while being self-­sufficient.
+
+Tendrl UI, while under the Tendlr umbrella, is a separate stack that can plug into the Core stack. The UI stack may have server­side components of it’s own to satisfy UI­specific functionality that the Core API does not provide, such as filtering, sorting, searching etc.
+
+Additional stacks may be added in the future to enable centralised logging, analytics, evented real­time notifications etc.
+
