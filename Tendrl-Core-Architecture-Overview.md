@@ -24,6 +24,19 @@ Central Store (Store)
    * YAML descriptions for each of the Operations specific to every instance of the Storage Systems being managed.
 * Nothing ever happens anywhere in the Tendrl deployment, without it being written to the Store first.
 
+### Central Store (Store)
+
+* The Store is a key-value object store that contains all the state information for a Tendrl based deployment.
+* The Store contains:
+   * Storage System State Information in the Storage System’s own representation, without a pre-defined schema.
+   * Storage System State Definition, which is a YAML file that describes the access methods, data types and the general layout of the State Information.
+   * Operations hierarchy, which is a Job Queue. This also includes updates regarding the Operations being executed.
+   * Status of every relevant Tendrl and Storage System process/component that needs to be monitored.
+   * Current time series data needed for automated conditional triggers.
+   * Provisioning templates.
+   * YAML descriptions for each of the Operations specific to every instance of the Storage Systems being managed.
+* Nothing ever happens anywhere in the Tendrl deployment, without it being written to the Store first.
+
 ### Tendrl Node Agent (Agent)
 
 * Primarily handles host related operations.
