@@ -24,18 +24,16 @@ Central Store (Store)
    * YAML descriptions for each of the Operations specific to every instance of the Storage Systems being managed.
 * Nothing ever happens anywhere in the Tendrl deployment, without it being written to the Store first.
 
+### Tendrl Node Agent (Agent)
 
-### Tendrl Node Agent (Agent)                                                                                                                                                                  
-                                                                                                                                                                                               
-* Primarily handles host related operations.                                                                                                                                                   
-* For a host to be managed by Tendrl, an Agent has to run on that host and it must be able to convey it’s own status to the Central Store.                                                     
-* Agents are responsible for all operations local to the host they’re on, such as:                                                                                                             
-   * Hardware interface via an external tool/library. This includes local disk management.                                                                                                     
-   * Process monitoring for the various system and Storage System daemons, including the Tendrl Bridge via systemd.                                                                            
-   * Invocation of host-local Provisioning Operations.                                                                                                                                         
-   * Monitoring and gathering of the system’s status, including collection time series data.                                                                                                   
-* Agents also co-ordinate cluster-wide Operations. One of the Agents becomes a temporary master for an Operation and ensures the appropriate distribution to other Agents. All of this is co-ordinated via the Central Store.                                                                                                                                                                 
-
+* Primarily handles host related operations.
+* For a host to be managed by Tendrl, an Agent has to run on that host and it must be able to convey it’s own status to the Central Store.
+* Agents are responsible for all operations local to the host they’re on, such as:
+   * Hardware interface via an external tool/library. This includes local disk management.
+   * Process monitoring for the various system and Storage System daemons, including the Tendrl Bridge via systemd.
+   * Invocation of host-local Provisioning Operations.
+   * Monitoring and gathering of the system’s status, including collection time series data.
+* Agents also co-ordinate cluster-wide Operations. One of the Agents becomes a temporary master for an Operation and ensures the appropriate distribution to other Agents. All of this is co-ordinated via the Central Store.
 
 ### Tendrl SDS Bridge (Bridge)
 
