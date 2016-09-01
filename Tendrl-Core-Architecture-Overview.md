@@ -1,5 +1,3 @@
-# Tendrl Core Architecture Overview
-
 Tendrl Core stack provides the essential provisioning, management and monitoring capabilities to the supported Storage Systems. The most important design principle is that the Core stack should never be affected by the failure of any other stack that integrates with it. The Core stack must always be self-sufficient.
 
 ## Responsibilities of the Individual Core Components
